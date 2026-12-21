@@ -390,6 +390,7 @@
 		786A622F307C0E56004E07BC /* cell.12.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = cell.12.png; sourceTree = "<group>"; };
 		786A6230307C0E56004E07BC /* cell.13.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = cell.13.png; sourceTree = "<group>"; };
 		786A6231307C0E56004E07BC /* cell.14.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = cell.14.png; sourceTree = "<group>"; };
+		7870257A30D989BD007020B8 /* cloudKitMonthly.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = cloudKitMonthly.html; sourceTree = "<group>"; };
 		7873E3382DBD64150038E6AF /* widgets.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = widgets.png; sourceTree = "<group>"; };
 		7873E3392DBD64CA0038E6AF /* widgets.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = widgets.png; sourceTree = "<group>"; };
 		7873E33A2DBD8D690038E6AF /* widgets.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = widgets.png; sourceTree = "<group>"; };
@@ -2021,6 +2022,7 @@
 				975E7077284BE3F900241F55 /* .gitignore */,
 				975E7075284BE3EB00241F55 /* index.html */,
 				78FAEB042EBFB855000E177A /* cloudKitDaily.html */,
+				7870257A30D989BD007020B8 /* cloudKitMonthly.html */,
 				78815C182B65D30E000234DA /* maxdaylight */,
 				973AEB382900633600146F05 /* au */,
 				784C60C32F81EFE700D6E9C4 /* br */,
